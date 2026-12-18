@@ -261,7 +261,7 @@ $("#ig1").href=$("#ig2").href=CFG.insta;$("#ig1").textContent=CFG.handle;$("#ig2
 const tel="tel:"+CFG.phone.replace(/[^+\d]/g,"");
 $("#tel").href=$("#tel2").href=tel;$("#tel").textContent=$("#tel2").textContent=CFG.phone;
 $("#when").innerHTML=CFG.dates;$("#when").style.display=CFG.dates?"":"none";
-$("#early").innerHTML=`<h3>Early Bird · PKR ${CFG.fees.early}</h3><p>Valid only on the day the registration forms are published, and not afterwards.</p>`;
+$("#early").innerHTML=`<h3>Early Bird · Delegate PKR ${CFG.fees.earlyDelegate} · Delegation PKR ${CFG.fees.earlyDelegation}</h3><p>Valid only on the day the registration forms are published, and not afterwards.</p>`;
 $("#two").innerHTML=`<div class="reg"><h3>Delegate</h3><div class="price">PKR ${CFG.fees.delegate}<small>per delegate</small></div><p>Signing up on your own? We will place you in a committee and assign you a country.</p><a href="${CFG.links.delegate}" class="btn fill" target="_blank" rel="noopener">Register as Delegate</a></div><div class="reg"><h3>Delegation</h3><div class="price">PKR ${CFG.fees.delegation}<small>total</small></div><p>Coming as a school or group? A head delegate registers everyone together.</p><a href="${CFG.links.delegation}" class="btn fill" target="_blank" rel="noopener">Register a Delegation</a></div>`;
 $("#cgrid").innerHTML=CFG.committees.map(c=>`<div class="card${c.crisis?" crisis":""}"><h3>${c.name}</h3><div class="ab">${c.ab}</div><p><em>Agenda:</em> ${c.agenda}</p></div>`).join("");
 $("#acc").innerHTML=CFG.rules.map(r=>`<div><button>${r[0]}</button><div class="bd">${r[1]}</div></div>`).join("");
